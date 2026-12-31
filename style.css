@@ -1,0 +1,32 @@
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:#071226;color:#fff;font:16px/1.6 system-ui,sans-serif}
+a{color:#4da3ff}
+nav{position:sticky;top:0;z-index:2;display:flex;gap:18px;align-items:center;overflow-x:auto;white-space:nowrap;padding:12px 16px;background:#0a1830;border-bottom:1px solid #1d3661}
+nav a{color:#fff;text-decoration:none}
+nav .brand{font-weight:700}
+button{order:-1;font:inherit;background:#0a84ff;color:#fff;border:0;border-radius:6px;padding:5px 12px;cursor:pointer}
+main{max-width:1000px;margin:auto;padding:0 16px}
+.hero{margin:0 -16px;padding:220px 20px 36px;background:linear-gradient(#07122600 20%,#071226 75%),url(cover.jpg) 40% top/cover}
+h1{font-size:clamp(2.2rem,8vw,3.8rem);line-height:1.1;margin:0}
+em{font-style:normal;color:#2997ff}
+h2{font-size:1.5rem;border-left:4px solid #0a84ff;padding-left:12px}
+h3{margin:8px 0}
+section{padding:24px 0}
+.btn{display:inline-block;margin:4px 8px 4px 0;padding:9px 18px;border-radius:99px;background:#0a6fe0;color:#fff;text-decoration:none}
+.ghost{background:none;border:1px solid #4da3ff}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{background:#0c1d3b;border:1px solid #1d3661;border-radius:14px;padding:16px}
+.art{height:90px;display:grid;place-items:center;font-size:2.4rem;border-radius:8px;background:#102a54;color:#4da3ff}
+.about{display:flex;gap:24px;flex-wrap:wrap}
+.about div{flex:1;min-width:240px}
+.about img{border-radius:50%;object-fit:cover;border:3px solid #0a84ff}
+.tags span{display:inline-block;margin:0 6px 8px 0;padding:4px 12px;border:1px solid #2c5391;border-radius:6px}
+ul{padding-left:20px}
+.muted{color:#a9bcda;font-size:.9rem}
+@media(min-width:1100px){body{padding-left:220px}nav{position:fixed;left:0;bottom:0;width:220px;flex-direction:column;align-items:flex-start;padding:28px 24px}button{order:0}.hero{padding:120px 40px 56px;background:linear-gradient(90deg,#071226 25%,#07122600),url(cover.jpg) center/cover}.hero{display:flex;flex-direction:column;align-items:flex-start}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+img.art{width:100%;object-fit:cover}
+.shots{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+figure{margin:0}
+figure img{width:100%;height:auto;border-radius:14px;border:1px solid #1d3661}
